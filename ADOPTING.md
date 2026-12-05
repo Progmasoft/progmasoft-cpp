@@ -21,9 +21,10 @@ Deviations of this project are listed below.
 Do not copy the rules into the project. A copy drifts from the guidelines, and two documents that disagree are worse
 than one.
 
-State the language version in the same section, C++20 or C++17; [the guidelines say how to
+State the language version in the same section, C++20, C++23 or C++17; [the guidelines say how to
 choose](Progmasoft_Core_Cpp_Coding_Guidelines/Common/LANGUAGE.md), and the project follows the page of its version
 ([C++20](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp20/LANGUAGE.md),
+[C++23](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp23/LANGUAGE.md), which adds to the C++20 page,
 [C++17](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp17/LANGUAGE.md)).
 
 ## 2. Copy the profiles

@@ -37,7 +37,8 @@ as errors, in a CI job of its own.
 -Wcomma
 ```
 
-With `clang-cl`, each flag is passed as `/clang:<flag>`, and the language standard as `/std:c++20` or `/std:c++17`.
+With `clang-cl`, each flag is passed as `/clang:<flag>`, and the language standard as `/std:c++20` or `/std:c++17`; C++23, which `clang-cl` has no `/std` value for, as
+`/clang:-std=c++23`.
 
 These flags apply to first-party code only. Third-party code is compiled with its own options; its headers are included
 as system headers (`-isystem`, or the build tool's equivalent), so their warnings do not fail the build.
