@@ -5,7 +5,8 @@
 
 C++20 is the default version: for applications and for libraries used inside one product. A C++20 project follows every
 chapter of [Common](../Common/PRINCIPLES.md) and the rules below, which use what C++20 adds. The
-[C++17 page](../Cpp17/LANGUAGE.md) gives the C++17 form of each of them.
+[C++17 page](../Cpp17/LANGUAGE.md) gives the C++17 form of each of them, and the [C++23 page](../Cpp23/LANGUAGE.md) the
+rules a C++23 project adds to them.
 
 ## Building
 

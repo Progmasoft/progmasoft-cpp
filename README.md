@@ -9,7 +9,7 @@ conventions each time.
 
 | Guidelines | Languages | State |
 | --- | --- | --- |
-| [Progmasoft Core C++ Coding Guidelines](#progmasoft-core-c-coding-guidelines) | C++17, C++20 | written |
+| [Progmasoft Core C++ Coding Guidelines](#progmasoft-core-c-coding-guidelines) | C++17, C++20, C++23 | written |
 | [Progmasoft Core C Coding Guidelines](#progmasoft-core-c-coding-guidelines) | C11, GNU99 | written |
 
 They are written for anyone who wants a complete, opinionated rule set to adopt. Progmasoft's own C++ projects follow
@@ -27,7 +27,7 @@ left to the author.
 
 ## Progmasoft Core C++ Coding Guidelines
 
-The guidelines for C++17 and C++20, in `Progmasoft_Core_Cpp_Coding_Guidelines/`.
+The guidelines for C++17, C++20 and C++23, in `Progmasoft_Core_Cpp_Coding_Guidelines/`.
 
 ### Contents
 
@@ -52,10 +52,11 @@ Each version has a page of its own with the rules that use its features:
 | Version | Covers |
 | --- | --- |
 | [C++20](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp20/LANGUAGE.md) | the default: concepts, designated initializers, defaulted comparisons, ranges, `std::span`, `std::format` |
+| [C++23](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp23/LANGUAGE.md) | when the pinned toolchain has it: every C++20 rule, plus `std::expected`, `std::print`, explicit object parameters, `std::ranges::to`, `std::flat_map`, `std::mdspan` |
 | [C++17](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp17/LANGUAGE.md) | for libraries used by other projects: the C++17 form of each C++20 rule, and the checks for later standards |
 
-The guidelines are in `Progmasoft_Core_Cpp_Coding_Guidelines/`: `Common/` holds what applies to both versions, `Cpp20/`
-and `Cpp17/` what applies to one. [`index.json`](Progmasoft_Core_Cpp_Coding_Guidelines/index.json) lists every document
+The guidelines are in `Progmasoft_Core_Cpp_Coding_Guidelines/`: `Common/` holds what applies to every version; `Cpp20/`,
+`Cpp23/` and `Cpp17/` hold what applies to one (a C++23 project follows `Cpp20/` as well). [`index.json`](Progmasoft_Core_Cpp_Coding_Guidelines/index.json) lists every document
 with its chapter and the versions it applies to, for tools that show or check the guidelines; its schema is
 [schemastore.progmasoft.com/json/progmasoft-cpp-index.json](https://schemastore.progmasoft.com/json/progmasoft-cpp-index.json).
 
@@ -64,7 +65,7 @@ records a deviation. [Contributing](CONTRIBUTING.md) explains how to propose a c
 
 ### The short version
 
-- C++17 or C++20, formatted by the [clang-format
+- C++17, C++20 or C++23, formatted by the [clang-format
   profile](Progmasoft_Core_Cpp_Coding_Guidelines/Common/FORMATTING.md#the-profile), checked by the [clang-tidy
   profile](Progmasoft_Core_Cpp_Coding_Guidelines/Common/TOOLING.md#132-the-clang-tidy-profile) with every warning an
   error.

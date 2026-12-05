@@ -7,6 +7,14 @@ A revision of Progmasoft C/C++ Styles is named by its date. A change that requir
 
 ## Unreleased
 
+Progmasoft Core C++ Coding Guidelines cover C++23 next to C++20 and C++17.
+[The C++23 page](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp23/LANGUAGE.md) is for an application or an in-product
+library whose pinned toolchain implements the C++23 features it uses. It keeps every C++20 rule and adds `std::expected`
+as `Expected<T>`, `std::print`, explicit object parameters, `if consteval`, `std::to_underlying`, `std::ranges::to` and
+the new views, `std::flat_map`, `std::mdspan` and `std::move_only_function`; `std::generator`, `import std`,
+`std::stacktrace` and `[[assume]]` are not used. A table gives the C++20 form of each rule. C++20 stays the default;
+existing projects need no change. `index.json` lists `cpp23`, whose documents are the C++20 and C++23 pages.
+
 Progmasoft Core C Coding Guidelines cover GNU99 next to C11. The chapters that apply to both moved to
 `Progmasoft_Core_C_Coding_Guidelines/Common/`; `C11/LANGUAGE.md` and `Gnu99/LANGUAGE.md` hold what applies to one
 version, and Language (chapter 9) says how a project chooses. GNU99 is `-std=gnu99` with the GNU extensions, and a

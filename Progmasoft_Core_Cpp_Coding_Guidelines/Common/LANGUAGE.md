@@ -3,14 +3,16 @@
 
 # 5. Language
 
-The guidelines cover two language versions, and a project picks one:
+The guidelines cover three language versions, and a project picks one:
 
 - **[C++20](../Cpp20/LANGUAGE.md)** is the default, for applications and for libraries used inside one product.
+- **[C++23](../Cpp23/LANGUAGE.md)** is for the same kind of project, when its pinned toolchain implements every C++23
+  feature it uses. It keeps every C++20 rule and adds the rules that use C++23 features.
 - **[C++17](../Cpp17/LANGUAGE.md)** is for a library meant for other people's projects, because C++17 is still the
   widest common target and code written for it also works in every later standard.
 
 A project builds with exactly its version and no compiler extensions. Its deviations do not change the version. This
-chapter holds the rules of both versions; the page of each version adds what uses its own features.
+chapter holds the rules of every version; the page of each version adds what uses its own features.
 
 ## 5.1 Functions
 
