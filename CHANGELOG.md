@@ -7,6 +7,13 @@ A revision of Progmasoft C/C++ Styles is named by its date. A change that requir
 
 ## Unreleased
 
+Progmasoft GNUlike C Coding Guidelines are written, in `Progmasoft_GNUlike_C_Coding_Guidelines/`: C projects with the
+layout and names of the GNU Coding Standards, in strict ISO C11 (`-std=c11 -pedantic-errors`, no GNU extensions) with
+the LLVM toolchain and no GCC requirement. Indentation is eight spaces with tabs forbidden, lines end by column 100,
+and braces are placed as in Core C. Names are `snake_case`, with module prefixes. Documentation follows Core C's Doxygen
+rules, and Core C's other chapters apply unchanged. A `.clang-format` profile based on clang-format's `GNU` style is
+included. Existing projects need no change.
+
 Progmasoft Core C++ Coding Guidelines cover C++23 next to C++20 and C++17.
 [The C++23 page](Progmasoft_Core_Cpp_Coding_Guidelines/Cpp23/LANGUAGE.md) is for an application or an in-product
 library whose pinned toolchain implements the C++23 features it uses. It keeps every C++20 rule and adds `std::expected`
