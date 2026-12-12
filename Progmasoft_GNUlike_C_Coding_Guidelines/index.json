@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemastore.progmasoft.com/json/progmasoft-cpp-index.json",
+  "title": "Progmasoft GNUlike C Coding Guidelines",
+  "license": "CC-BY-4.0",
+  "standards": [
+    {
+      "id": "c11",
+      "name": "C11",
+      "default": true,
+      "for": "every C project that follows these guidelines: strict ISO C11, with no GNU extensions",
+      "documents": ["C11/LANGUAGE.md"]
+    }
+  ],
+  "documents": [
+    { "id": "principles", "chapter": 1, "title": "Principles", "path": "Common/PRINCIPLES.md", "standards": ["c11"] },
+    { "id": "formatting", "chapter": 2, "title": "Formatting", "path": "Common/FORMATTING.md", "standards": ["c11"] },
+    { "id": "naming", "chapter": 3, "title": "Naming", "path": "Common/NAMING.md", "standards": ["c11"] },
+    { "id": "tooling", "chapter": 4, "title": "Tooling", "path": "Common/TOOLING.md", "standards": ["c11"] },
+    { "id": "c11", "title": "C11", "path": "C11/LANGUAGE.md", "standards": ["c11"] }
+  ]
+}

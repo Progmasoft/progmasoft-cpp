@@ -11,6 +11,7 @@ conventions each time.
 | --- | --- | --- |
 | [Progmasoft Core C++ Coding Guidelines](#progmasoft-core-c-coding-guidelines) | C++17, C++20, C++23 | written |
 | [Progmasoft Core C Coding Guidelines](#progmasoft-core-c-coding-guidelines) | C11, GNU99 | written |
+| [Progmasoft GNUlike C Coding Guidelines](#progmasoft-gnulike-c-coding-guidelines) | C11 | written |
 
 They are written for anyone who wants a complete, opinionated rule set to adopt. Progmasoft's own C++ projects follow
 them, among them [Catch3](https://github.com/Progmasoft/catch3) and [Tazelish](https://github.com/Progmasoft/tazelish).
@@ -125,6 +126,33 @@ the same form as the C++ index.
 - Ownership in names and contracts: `Create` and `Destroy`, `Init` and `Deinit`; `realloc` through a temporary pointer;
   no allocation of zero bytes; sizes checked for overflow.
 - Every function documented with Doxygen, at its declaration and its definition.
+
+## Progmasoft GNUlike C Coding Guidelines
+
+The guidelines for C projects that want the layout and names of the [GNU Coding
+Standards](https://www.gnu.org/prep/standards/), in `Progmasoft_GNUlike_C_Coding_Guidelines/`. They write down only
+what differs from the Core C guidelines; Core C's other chapters apply unchanged, with names written in `snake_case`.
+They are not Core C's GNU99 page: GNU99 keeps Core C's layout and allows the GNU extensions, GNUlike takes GNU's layout
+and forbids them.
+
+| Chapter | Covers |
+| --- | --- |
+| [1. Principles](Progmasoft_GNUlike_C_Coding_Guidelines/Common/PRINCIPLES.md) | what is taken from GNU, what differs from it, the Core C chapters that apply |
+| [2. Formatting](Progmasoft_GNUlike_C_Coding_Guidelines/Common/FORMATTING.md) | the `.clang-format` profile, based on clang-format's `GNU` style |
+| [3. Naming](Progmasoft_GNUlike_C_Coding_Guidelines/Common/NAMING.md) | `snake_case` names, module prefixes, file names |
+| [4. Tooling](Progmasoft_GNUlike_C_Coding_Guidelines/Common/TOOLING.md) | clang, `clang-format`, `clang-tidy` and lld; commands |
+| [C11](Progmasoft_GNUlike_C_Coding_Guidelines/C11/LANGUAGE.md) | the only version: `-std=c11 -pedantic-errors`, no GNU extensions, no required compiler |
+
+### The GNUlike guidelines in short
+
+- Strict ISO C11 with `-pedantic-errors`, no GNU extensions, no GCC requirement. Clang, `clang-format`, `clang-tidy`
+  23 and lld.
+- Eight spaces, never tabs, 100 columns. The return type on its own line in a definition, the function name at the start
+  of the next. Braces as in Core C: on their own line, not indented, `} else`, no braces around a body of one statement.
+- `if (`, `example_list_free (list)`, `return total;`, `int *values`, `values[i]`.
+- `snake_case` variables, functions, tags and `typedef` names (no `_t`); `UPPER_SNAKE_CASE` enumerators and macros;
+  public names prefixed by their module, `example_list_create`. Files `example/example_list.h`.
+- Doxygen as in Core C.
 
 ## License
 
